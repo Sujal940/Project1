@@ -1,0 +1,12 @@
+name: CI - Website
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test-web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run web tests
+        run: chmod +x test-web.sh && ./test-web.sh
