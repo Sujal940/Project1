@@ -1,0 +1,15 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: refund-cronjob
+spec:
+  schedule: "0 * * * *"
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          containers:
+            - name: refund-scheduled
+              image: ghcr.io/sujal940/project1:latest
+              command: ["/usr/local/bin/refund", "200", "10"]
+          restartPolicy: OnFailure
