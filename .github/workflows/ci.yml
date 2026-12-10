@@ -1,0 +1,12 @@
+name: CI - C Function
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test-c:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run C tests
+        run: chmod +x test.sh && ./test.sh
