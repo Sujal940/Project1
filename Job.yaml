@@ -1,0 +1,13 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: refund-job
+spec:
+  template:
+    spec:
+      containers:
+        - name: refund-worker
+          image: ghcr.io/sujal940/project1:latest
+          command: ["/usr/local/bin/refund", "200", "10"]
+      restartPolicy: Never
+  backoffLimit: 2
