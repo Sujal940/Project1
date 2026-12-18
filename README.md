@@ -66,6 +66,8 @@ python3 server.py
 
 Then open http://localhost:8000 in your browser
 
+AI Assistance
 
+AI tools were used to help draft documentation (README.md), clean up index.html, and review CI/CD workflows and testing steps for this project. All code, configurations, and final commits were reviewed and verified before submission.
 
 
